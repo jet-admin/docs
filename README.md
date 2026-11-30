@@ -11,6 +11,8 @@ Connect [200+ data sources](https://www.jetadmin.io/integrations), from database
 
 <figure><img src=".gitbook/assets/image (1014).png" alt=""><figcaption></figcaption></figure>
 
+{% embed url="https://www.youtube.com/watch?v=be00k-YWhoY" %}
+
 ## Start building
 
 * [What can I build?](getting-started/what-can-i-build.md)
