@@ -52,6 +52,8 @@ Once connected, all sources use the same app-building tools:
 
 For example, sync Salesforce and Stripe and blend accounts with invoices in one table. Build a table view and detail view, then add an agent so your team can ask questions about the blended data in plain language.
 
+{% embed url="https://www.youtube.com/watch?v=Y35a0Uoe6nE" %}
+
 ## Connection limits
 
 {% hint style="danger" %}
