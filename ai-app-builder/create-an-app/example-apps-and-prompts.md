@@ -14,6 +14,8 @@ Continue with [Build a support dashboard](../practical-guides/build-a-support-da
 
 Continue with [Build a customer portal](../practical-guides/build-a-customer-portal.md) to configure and test customer isolation.
 
+{% embed url="https://www.youtube.com/watch?v=UWaRyS841E0" %}
+
 ## Approval app
 
 > Build a purchase-request app using PurchaseRequests. Show a staff request list and a manager queue for Pending requests. Managers can approve or reject a request with a recorded decision and reason.
