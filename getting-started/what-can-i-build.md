@@ -18,6 +18,8 @@ Let customers sign in to see their own orders, tickets, or account details. Star
 
 <figure><img src="../.gitbook/assets/image (1018).png" alt=""><figcaption></figcaption></figure>
 
+{% embed url="https://www.youtube.com/watch?v=jYpedJQudQg" %}
+
 ## Dashboards and approvals
 
 Turn connected data into a dashboard for the measures people actually use. Add an [approval workflow](../workflow/practical-guides/create-an-approval-process.md) when a change needs review before it takes effect.
