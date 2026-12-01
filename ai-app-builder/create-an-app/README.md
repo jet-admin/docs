@@ -28,6 +28,8 @@ In the builder preview, planning and generation follow separate steps. For an ap
 
 Check the proposed pages, data sources, actions, and user access. Confirm the plan when it matches your request. If the plan is incomplete, ask for a complete summary before approving it. Preview starts after the initial generation finishes.
 
+{% embed url="https://www.youtube.com/watch?v=wuWkEUT9TQ8" %}
+
 ## Choose a design or start from a template
 
 Use the design picker alongside the creation prompt to choose your app's visual style. The selected design also guides later assistant edits.
