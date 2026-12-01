@@ -12,6 +12,8 @@ Connect a database, API, business application, or Jet Database before asking the
 
 Connection setup makes the source available to the project. Resource selection tells the assistant which connected source to use for the task.
 
+{% embed url="https://www.youtube.com/watch?v=XJHLid2X87Q" %}
+
 ## Connect during app planning
 
 In the AI App Builder preview, you can name the resource in your initial request. When access is needed, the assistant presents a connection request before planning the app.
