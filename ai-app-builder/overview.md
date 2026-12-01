@@ -23,6 +23,8 @@ Start with [Build your first app with AI](../getting-started/start-here.md).
 | Console          | Read logs and investigate errors.                                                                |
 | Publish          | Release the reviewed app.                                                                        |
 
+{% embed url="https://www.youtube.com/watch?v=wFXnVlgh_OU" %}
+
 ## Follow a learning path
 
 1. [Learn the AI Assistant controls](ai-assistant/).
