@@ -6,6 +6,8 @@ icon: wand-magic-sparkles
 
 This walks you through building a working app in Jet Admin, end to end: describe it, connect your data, and publish it. You'll have something running in a few minutes.
 
+{% embed url="https://www.youtube.com/watch?v=4XtD_Cb1qpA" %}
+
 ## Before you begin
 
 Use a project where you can build an app and a small test dataset. Prepare a **Tickets** table with **Name**, **Status**, **Priority**, and **Assigned to** fields. Add three clearly labeled test records: two Open tickets and one Closed ticket. Use [Jet Databases](../user-guide/jet-databases/) or an existing connected source.
