@@ -9,6 +9,8 @@ icon: brain-circuit
 
 The Ask AI feature converts plain text instructions into working API requests, SQL queries, transformation scripts, and a variety of other outputs. Review and test the generated output against your source schema and expected results before using it in the app.
 
+{% embed url="https://www.youtube.com/watch?v=z2mjY1EU_Q8" %}
+
 ### Ask AI for API
 
 Ask AI simplifies working with APIs. You can type a request in plain English, provide a curl command, or link to Swagger documentation, and it can draft an API call for you to inspect and test.
