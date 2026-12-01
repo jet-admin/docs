@@ -34,6 +34,8 @@ Each row represents a record, and each column represents a field. Use the table 
 
 </details>
 
+{% embed url="https://www.youtube.com/watch?v=0nRHFy6oPmw" %}
+
 ## Filter records
 
 Select **Filter**, choose a field, and set its condition and value. For example, select **priority**, **equals**, and **Low**.
