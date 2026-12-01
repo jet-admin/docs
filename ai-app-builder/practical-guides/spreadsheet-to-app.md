@@ -82,6 +82,8 @@ Connect your sheet through the [Google Sheets integration](../../classic-app-bui
 
 Tell the assistant to use that resource and worksheet. Verify that the app displays the correct rows. If the app will edit the sheet, test one permitted update and check the result in the source.
 
+{% embed url="https://www.youtube.com/shorts/47oG3a7lTSs" %}
+
 ## 3. Describe the app you want
 
 Once the data is available, give the assistant the exact resource and table name, who will use the app, and what they need to do.
