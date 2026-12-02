@@ -13,6 +13,8 @@ Make sure you:
 * Have access to the Slack workspace
 * Created an agent in JetAdmin
 
+{% embed url="https://www.youtube.com/watch?v=dBGJ7kjQc0Y" %}
+
 ### Setup
 
 {% stepper %}

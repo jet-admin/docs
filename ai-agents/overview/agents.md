@@ -10,6 +10,8 @@ description: >-
 
 Agents in JetAdmin are AI components that can understand a task, decide what actions to take, and execute them using available tools. They don’t rely on fixed steps instead, they determine the best way to complete a task based on your instructions and context.
 
+{% embed url="https://www.youtube.com/watch?v=YwGZkFqzeeY" %}
+
 ### Key Characteristics
 
 * **Decision-based**: choose actions instead of following fixed logic
@@ -85,7 +87,7 @@ Run the agent with different inputs to make sure it:
 
 Agents in JetAdmin combine instructions, tools, and built-in decision logic to figure out the best way to complete a task, one step at a time.
 
-{% @arcade/embed flowId="shdqfKBJ6wLtfV5WnaLm" url="https://app.arcade.software/share/shdqfKBJ6wLtfV5WnaLm" %}
+{% @arcade/embed url="https://app.arcade.software/share/shdqfKBJ6wLtfV5WnaLm" flowId="shdqfKBJ6wLtfV5WnaLm" %}
 
 {% hint style="info" %}
 ### Agents vs Workflows

@@ -6,6 +6,8 @@ description: Creating workflows using the Ask AI feature
 
 Use **Ask AI** to draft workflow steps from a plain-language description, then review and test the result.
 
+{% embed url="https://www.youtube.com/watch?v=fpVXmx70P90" %}
+
 ## Open Ask AI
 
 1. Configure a supported trigger and open its workflow builder.

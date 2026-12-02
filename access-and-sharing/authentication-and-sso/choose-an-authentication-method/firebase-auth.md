@@ -12,6 +12,8 @@ Use the Firebase Auth option when Firebase is the identity system for your app's
 
 The provider selector identifies Firebase Auth as available on All plans. Confirm any additional requirements shown in your app when configuring it.
 
+{% embed url="https://www.youtube.com/watch?v=FGXkthvlUbA" %}
+
 ## Prepare a test
 
 Use a Firebase test account intended for this app. Verify that sign-in resolves to the expected person, that membership and team assignment are correct, and that the published app grants only the intended access.
