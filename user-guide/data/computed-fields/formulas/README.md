@@ -9,6 +9,8 @@ icon: square-root-variable
 
 A formula is a method to access every piece of data and build up to as complicated a data flow pattern as you need it to be. You can combine, modify, or calculate the values, or you can even pull up an access control system based on logical conditions set by an appropriate formula.
 
+{% embed url="https://www.youtube.com/watch?v=b5Dxdc22coY" %}
+
 Let's build a basic example.
 
 1. Click on the `Add Column`
@@ -19,7 +21,7 @@ Let's build a basic example.
 6. Choose **Concat** -> **First name** and **Last Name**
 7. Add a **separator** to the **Expression**
 
-{% @arcade/embed flowId="GsemKXJ2m0INJSznTgDa" url="https://app.arcade.software/share/GsemKXJ2m0INJSznTgDa" %}
+{% @arcade/embed url="https://app.arcade.software/share/GsemKXJ2m0INJSznTgDa" flowId="GsemKXJ2m0INJSznTgDa" %}
 
 ### Basic Math Operations
 
@@ -33,14 +35,14 @@ In a formula, you can reference columns by name and use these to do mathematical
 
 Jet Admin also has several useful functions that you can use in your formulas.
 
-**A key thing to remember when using functions is that&#x20;**_**a message will appear that shows you exactly how to use each function when you click on it.**_ This way, you never have to remember or think about how to use a given formula, you can simply read how to use it and enter or choose the values you need from the menu. <br>
+**A key thing to remember when using functions is that&#x20;**_**a message will appear that shows you exactly how to use each function when you click on it.**_ This way, you never have to remember or think about how to use a given formula, you can simply read how to use it and enter or choose the values you need from the menu.<br>
 
 There are four different groups of built-in functions:
 
 * General Functions – e.g. CONCAT(), IS\_NULL(), LOWER()
-* Logical Functions – e.g. IF(), EQ(), AND()
-* Mathematical Functions – e.g. ROUND(), ABS(), SUM()
-* Date & Time Functions – e.g. NOW(), MONTH(), IS\_DATE\_AFTER()
+* Logical Functions – e.g. IF(), EQ(), AND()
+* Mathematical Functions – e.g. ROUND(), ABS(), SUM()
+* Date & Time Functions – e.g. NOW(), MONTH(), IS\_DATE\_AFTER()
 
 **Simple Example:**\
 You have a table where _First Name_ and _Last Name_ are separate fields, but you would like to concatenate them to display them in one field.
@@ -48,7 +50,7 @@ You have a table where _First Name_ and _Last Name_ are separate fields, but you
 1. Select your table, and then click on _Add Computed Column_ in the component menu.
 2. Click on the _ƒx Formula_ button next to the value field.
 3. Select or search for the CONCAT() function in the menu that appears.
-4. Enter the values that you want to concatenate. Like the message shows when you select CONCAT(), the appropriate syntax is CONCAT(_VALUE1,_ _VALUE2_). _VALUE1_ and _VALUE2_ can be fields in your table, or they can be something else (e.g. a string in quotes: "string" – this might be useful for adding a space between table values). For this example, the final result will look like this:
+4. Enter the values that you want to concatenate. Like the message shows when you select CONCAT(), the appropriate syntax is CONCAT(_VALUE1,_ _VALUE2_). _VALUE1_ and _VALUE2_ can be fields in your table, or they can be something else (e.g. a string in quotes: "string" – this might be useful for adding a space between table values). For this example, the final result will look like this:
 
 ```
 =CONCAT(first_name, " ", last_name)
@@ -74,9 +76,9 @@ In this use case, we will create a custom column in the Customer table and calcu
 
 ### Formulas variables
 
-Essentially, this is a tabbed pop-up window that reflects all the components on the current page, a list of functions, and a set of filters to manage data in the selected table.&#x20;
+Essentially, this is a tabbed pop-up window that reflects all the components on the current page, a list of functions, and a set of filters to manage data in the selected table.
 
-The number and type of tabs depend on the context. This allows the user to have access to only those tools that apply to the objects he or she is working with. For example, if we work with table parameters, there will be a tab with filters. In case we drill down to a specific record of a table and have these record fields displayed on a page, a tab with Record components will be available:&#x20;
+The number and type of tabs depend on the context. This allows the user to have access to only those tools that apply to the objects he or she is working with. For example, if we work with table parameters, there will be a tab with filters. In case we drill down to a specific record of a table and have these record fields displayed on a page, a tab with Record components will be available:
 
 ![](../../../../.gitbook/assets/testgif46.gif)
 
@@ -86,7 +88,7 @@ When you configure the table parameters, the features displayed in the Formulas 
 
 #### Search tab
 
-In this tab, you see a general list of all available interactions with the current component or other components and parameters.&#x20;
+In this tab, you see a general list of all available interactions with the current component or other components and parameters.
 
 ![](../../../../.gitbook/assets/testgif54.gif)
 
@@ -104,7 +106,7 @@ Here you can access any data from your resources through any component (fields, 
 
 ### User-specific properties
 
-If you want to restrict access for a User or a Team to data that is relevant for their work within a JetAdmin app, you can quickly access the [User & Team properties](../../../../access-and-sharing/members-users-and-groups/user-and-team-properties.md) in these tabs and assign the user or team ID to the data columns which should be visible for them:&#x20;
+If you want to restrict access for a User or a Team to data that is relevant for their work within a JetAdmin app, you can quickly access the [User & Team properties](../../../../access-and-sharing/members-users-and-groups/user-and-team-properties.md) in these tabs and assign the user or team ID to the data columns which should be visible for them:
 
 ![](../../../../.gitbook/assets/testgif57.gif)
 
@@ -114,7 +116,7 @@ You can create custom columns in a table to handle cases such as math operations
 
 Use the App name and Environment name properties in your Application to filter your data.
 
-&#x20;![](../../../../.gitbook/assets/app1.jpg)
+![](../../../../.gitbook/assets/app1.jpg)
 
 #### Device properties
 

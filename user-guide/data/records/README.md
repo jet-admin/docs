@@ -11,6 +11,8 @@ For spreadsheet-style editing, see [Navigate the Data Editor](../new-ui-and-ux.m
 
 A filtered view changes which records you see. It is not an access-control rule.
 
+{% embed url="https://www.youtube.com/watch?v=nKwapk29m-A" %}
+
 ## Add a record in Jet Tables
 
 1. Open the table and select **New Record**.
